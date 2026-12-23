@@ -5,14 +5,12 @@ on:
   schedule:
     - cron: '0 0 1 * *' # run once a month on the 1st day
 
-# The workflow authenticates through GH_PAT_TOKEN; it does not need a
-# GITHUB_TOKEN grant.
-permissions: {}
+# The scheduled update action pushes an update branch and opens a pull request.
+permissions:
+  contents: write
+  pull-requests: write
 
-# To use this workflow please create a fine-grained personal access token for your repository with:
-# `contents: read and write`
-# `pull requests: read and write`
-# `workflows: read and write`
+# The repository or organization must allow the Actions token to create pull requests.
 
 jobs:
   release:
@@ -20,5 +18,4 @@ jobs:
     steps:
       - uses: grafana/plugin-actions/create-plugin-update@b82357e85d512c678416146ca4e9f8672bd108da # create-plugin-update/v2.0.2
         with:
-          # Make sure to save the token in your repository secrets as `GH_PAT_TOKEN`
-          token: ${{ secrets.GH_PAT_TOKEN }}
+          token: ${{ secrets.GITHUB_TOKEN }}
