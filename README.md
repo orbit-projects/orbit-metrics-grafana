@@ -5,6 +5,7 @@ Orbit Metrics Grafana is a native Grafana App plugin that bundles dashboards for
 ## Requirements
 
 - Grafana 13.2 or later.
+- Node.js 22 through 24 for building and testing the plugin; CI runs Node.js 22.
 - A Prometheus data source that scrapes an Orbit application's `/metrics` endpoint.
 - The Orbit application has `orbit-metrics-prometheus` installed and registered.
 

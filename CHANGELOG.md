@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- Document the supported Node.js build and test range.
+
 ## 0.1.0-alpha.1
 
 - Add the Orbit Metrics Grafana App plugin with runtime and HTTP dashboards.
