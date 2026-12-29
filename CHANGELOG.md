@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- Remove dated local check and dependency-advisory results from the development guide.
 - Document the supported Node.js build and test range.
 
 ## 0.1.0-alpha.1
