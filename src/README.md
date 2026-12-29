@@ -39,6 +39,7 @@ See [architecture](../docs/architecture/overview.md), [operations](../docs/opera
 
 ## Status
 
-Alpha review candidate; not yet published or signed. Hosted Grafana compatibility checks, signed artifact provenance, and deployment validation remain release gates.
+Alpha; public interfaces may change. Hosted Grafana compatibility checks, signed artifact
+provenance, and deployment validation remain release gates.
 
 Licensed under Apache-2.0.
