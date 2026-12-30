@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Refer to the plugin metadata for the minimum Grafana version without exposing a source-tree path.
+
 - Correct the packaged README's minimum Grafana version to match the plugin manifest.
 - Remove dated local check and dependency-advisory results from the development guide.
 - Document the supported Node.js build and test range.
